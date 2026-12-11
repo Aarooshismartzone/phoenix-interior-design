@@ -66,9 +66,8 @@ function Eyebrow({
 }) {
   return (
     <p
-      className={`flex items-center gap-3 text-sm font-medium ${
-        onNight ? "text-gold-night" : "text-gold"
-      }`}
+      className={`flex items-center gap-3 text-sm font-medium ${onNight ? "text-gold-night" : "text-gold"
+        }`}
     >
       <span className="h-px w-8 bg-current" />
       {children}
@@ -557,25 +556,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* FOOTER */}
-      <footer className="border-t border-night-line bg-night px-5 py-8 text-on-night sm:px-8">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-5 text-center sm:flex-row sm:text-left">
-          <div>
-            <p className="font-display text-lg">
-              Phoenix Interior Design Studio
-            </p>
-            <p className="mt-2 text-xs text-night-muted">
-              Designed to Inspire. Created to Last.
-            </p>
-          </div>
-
-          <p className="text-xs text-night-muted">
-            © {new Date().getFullYear()} Phoenix Interior Design Studio.
-            All rights reserved.
-          </p>
-        </div>
-      </footer>
+      <footer />
     </main>
   );
 }
